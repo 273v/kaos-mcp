@@ -20,7 +20,7 @@ from __future__ import annotations
 import asyncio
 import contextlib
 import logging
-from collections.abc import AsyncIterator
+from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 from typing import Any
 
@@ -174,7 +174,7 @@ async def bridge_logs_to_mcp(
     context: FastMCPContext,
     *,
     level: int | None = None,
-) -> AsyncIterator[McpLogHandler]:
+) -> AsyncGenerator[McpLogHandler]:
     """Install MCP log forwarding on the ``kaos`` root logger for this scope.
 
     All log records at *level* or above emitted to the ``kaos.*`` logger
