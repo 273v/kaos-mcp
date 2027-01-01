@@ -78,7 +78,7 @@ class ToolAdapter:
         handler.__name__ = tool.metadata.name.replace("-", "_")
         handler.__doc__ = tool.metadata.description
         handler.__annotations__ = self._build_annotations(tool.metadata)
-        handler.__signature__ = self._build_signature(tool.metadata)  # ty: ignore[unresolved-attribute]
+        handler.__signature__ = self._build_signature(tool.metadata)  # ty: ignore[missing-attribute]
         return handler
 
     def to_fastmcp_annotations(self, metadata: ToolMetadata) -> types.ToolAnnotations | None:

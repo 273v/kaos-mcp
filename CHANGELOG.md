@@ -8,6 +8,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `bridge_logs_to_mcp` is annotated as returning `AsyncGenerator`; behavior is unchanged.
+
+### Security
+
+- Raised the `mcp` floor to 1.30.0 (CVE-2026-59951, CVE-2026-115563,
+  CVE-2026-116684, CVE-2026-116685, CVE-2026-116686) and the `starlette` floor to
+  1.3.1 (PYSEC-2026-248, -249, -2280, -2281).
+- Updated the lock file (`certifi` PYSEC-2026-4320, `pyjwt` PYSEC-2026-4141 and PYSEC-2026-4183) and the pinned GitHub Actions.
+
 ## [0.1.5] — 2026-09-22
 
 First PyPI release carrying the 0.1.4 `mcp<2` import fix.
